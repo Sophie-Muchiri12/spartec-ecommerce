@@ -3,6 +3,9 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+'''
+app.database is used for 
+'''
 from app.database import Base, engine
 from app.routers import auth, products
 
